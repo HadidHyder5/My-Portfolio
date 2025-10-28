@@ -1,0 +1,100 @@
+.education-container {
+  padding: 2rem 0;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.education-container h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+  color: #646cff;
+}
+
+.education-section, .certifications-section {
+  margin-bottom: 4rem;
+}
+
+.education-section h3, .certifications-section h3 {
+  color: #646cff;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #646cff;
+  padding-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+.qualifications-list, .certifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.qualification-item, .certification-item {
+  background: rgba(100, 108, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 4px solid #646cff;
+  transition: all 0.3s;
+}
+
+.qualification-item:hover, .certification-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.qualification-header, .certification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.qualification-header h4, .certification-header h4 {
+  margin: 0;
+  color: #646cff;
+  font-size: 1.3rem;
+}
+
+.duration, .cert-year {
+  background: #646cff;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.institution, .cert-issuer {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.details, .cert-credential {
+  color: #666;
+  line-height: 1.5;
+  margin: 1rem 0;
+}
+
+.achievements {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(100, 108, 255, 0.1);
+}
+
+.achievements strong {
+  color: #646cff;
+}
+
+.achievements ul {
+  margin: 0.5rem 0 0 1rem;
+  padding: 0;
+}
+
+.achievements li {
+  margin: 0.25rem 0;
+  color: #666;
+}
